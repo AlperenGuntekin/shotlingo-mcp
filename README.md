@@ -1,4 +1,6 @@
 <h1 align="center">ShotLingo MCP: App Store screenshot generator for Claude, Cursor and VS Code</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alperenguntekin-shotlingo-mcp-620fbf5a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alperenguntekin-shotlingo-mcp-620fbf5a)
+
 
 <p align="center">
   Tell your agent: <i>"make my App Store screenshots in 12 languages and upload them."</i><br>
