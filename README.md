@@ -83,6 +83,15 @@ Then run `/mcp`, pick `plugin:shotlingo:shotlingo` and sign in.
 { "mcpServers": { "shotlingo": { "url": "https://mcp.shotlingo.com/mcp" } } }
 ```
 
+<a id="antigravity"></a>
+**Google Antigravity:** put this in `~/.gemini/config/mcp_config.json` (the key is `serverUrl`, not `url`):
+
+```json
+{ "mcpServers": { "shotlingo": { "serverUrl": "https://mcp.shotlingo.com/mcp" } } }
+```
+
+Then sign in once: open Plugins, Installed, click **Authenticate** next to `shotlingo`, and paste the code your browser shows. In the Antigravity CLI, run `/mcp`, pick `shotlingo` and choose **Authenticate**. Until you do this, the server stays listed but no tool works ([Antigravity MCP docs](https://antigravity.google/docs/mcp)).
+
 **VS Code:**
 
 ```bash
